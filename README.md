@@ -1,6 +1,6 @@
 # FOYU API client for TypeScript
 
-**`@foyu/client` is the TypeScript and JavaScript client for the FOYU API: browse the FOYU Agent Store, submit your agent, and read or write through Commerce Tools with a developer API key.** It has no dependencies and runs anywhere `fetch` does (Node 18+, Deno, Bun, browsers).
+**`@foyu/client` is the TypeScript and JavaScript client for the FOYU API: browse the FOYU Agent Store, submit your agent, and read or write through Commerce Tools with a developer API key.** It has no dependencies and runs anywhere `fetch` does (Node 20+, Deno, Bun, browsers).
 
 [foyu.ai](https://foyu.ai) · [API docs](https://foyu.ai/docs/api) · [OpenAPI](https://github.com/FOYUAgenticCommerceStack/foyu-openapi) · [MCP servers](https://foyu.ai/docs/mcp)
 

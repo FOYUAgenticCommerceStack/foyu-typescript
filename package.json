@@ -5,13 +5,37 @@
   "license": "Apache-2.0",
   "type": "module",
   "homepage": "https://foyu.ai/docs/api",
-  "repository": { "type": "git", "url": "git+https://github.com/FOYUAgenticCommerceStack/foyu-typescript.git" },
-  "keywords": ["foyu", "agentic-commerce", "ai-agents", "api-client", "commerce"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FOYUAgenticCommerceStack/foyu-typescript.git"
+  },
+  "keywords": [
+    "foyu",
+    "agentic-commerce",
+    "ai-agents",
+    "api-client",
+    "commerce"
+  ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
-  "files": ["dist"],
-  "engines": { "node": ">=18" },
-  "scripts": { "build": "tsc -p tsconfig.json", "test": "vitest run && npm run build" },
-  "devDependencies": { "typescript": "^5.7.2", "vitest": "^2.1.9" }
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitest": "^5.1.2"
+  }
 }
