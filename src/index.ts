@@ -79,5 +79,7 @@ function safeJson(text: string): unknown {
 }
 
 function randomKey(): string {
-  return `idem_${globalThis.crypto.randomUUID()}`;
+  const c = (globalThis as { crypto?: { randomUUID?: () => string } }).crypto;
+  if (c?.randomUUID) return `idem_${c.randomUUID()}`;
+  return `idem_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 12)}`;
 }
