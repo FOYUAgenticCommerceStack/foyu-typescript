@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use the FOYU TypeScript client, please cite it as below."
+title: "FOYU API client for TypeScript"
+version: "0.1.0"
+date-released: "2026-12-12"
+authors:
+  - name: "FOYU"
+    website: "https://foyu.ai"
+repository-code: "https://github.com/FOYUAgenticCommerceStack/foyu-typescript"
+url: "https://foyu.ai/docs/api"
+license: Apache-2.0
+keywords: [agentic commerce, API client, TypeScript, AI agents]

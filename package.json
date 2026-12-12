@@ -1,0 +1,17 @@
+{
+  "name": "@foyu/client",
+  "version": "0.1.0",
+  "description": "FOYU API client for TypeScript and JavaScript: the Agent Store, agent submissions and Commerce Tools with a developer key, plus any FOYU API route.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://foyu.ai/docs/api",
+  "repository": { "type": "git", "url": "git+https://github.com/FOYUAgenticCommerceStack/foyu-typescript.git" },
+  "keywords": ["foyu", "agentic-commerce", "ai-agents", "api-client", "commerce"],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist"],
+  "engines": { "node": ">=18" },
+  "scripts": { "build": "tsc -p tsconfig.json", "test": "vitest run && npm run build" },
+  "devDependencies": { "typescript": "^5.7.2", "vitest": "^2.1.9" }
+}
