@@ -24,7 +24,7 @@ await foyu.submitAgent(manifest);               // each new version goes back to
 const result = await foyu.callTool({            // FOYU's policy engine allows, asks or denies every write
   connection: "conn_...",
   action: "stock.update",
-  input: { sku: "OAT-1L", inStock: 24 },
+  input: { sku: "OAT-1L", inStock: true },
 });
 ```
 
