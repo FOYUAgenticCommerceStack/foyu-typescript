@@ -4,6 +4,14 @@
 
 [foyu.ai](https://foyu.ai) · [API docs](https://foyu.ai/docs/api) · [OpenAPI](https://github.com/FOYUAgenticCommerceStack/foyu-openapi) · [MCP servers](https://foyu.ai/docs/mcp)
 
+## Install
+
+```bash
+npm install github:FOYUAgenticCommerceStack/foyu-typescript
+```
+
+The package is not on npm yet, so npm fetches it from GitHub and builds it as it installs. It needs Node 20 or later.
+
 ## Use it
 
 ```ts
@@ -19,8 +27,6 @@ const result = await foyu.callTool({            // FOYU's policy engine allows, 
   input: { sku: "OAT-1L", inStock: 24 },
 });
 ```
-
-Until the package is on npm, clone this repository and run `npm install && npm run build`.
 
 | Method | Route |
 |---|---|
