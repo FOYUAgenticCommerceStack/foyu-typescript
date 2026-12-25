@@ -32,6 +32,7 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
     "test": "vitest run && npm run build"
   },
   "devDependencies": {
