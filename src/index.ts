@@ -1,4 +1,4 @@
-// FOYU API client for TypeScript and JavaScript. Works in Node 18+, Deno, Bun and browsers (uses fetch).
+// FOYU API client for TypeScript and JavaScript. Works in Node 20+, Deno, Bun and browsers (uses fetch).
 // Typed helpers cover the routes a developer API key can call; request() reaches any other FOYU API route.
 
 export interface FoyuClientOptions {
